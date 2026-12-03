@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="cclab-owner" content="{{EMAIL}}">
+  <title>{{NAME}} · My Cloud Lab Page</title>
+  <style>
+    :root { --a: #2563eb; --bg: #f6f8fb; --ink: #17212b; --muted: #5b6876; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--ink); }
+    header { background: linear-gradient(120deg, #1e3a8a, var(--a)); color: #fff; padding: 56px 24px 72px; text-align: center; }
+    header h1 { margin: 0 0 6px; font-size: 2.2rem; }
+    header p { margin: 0; opacity: .9; }
+    main { max-width: 760px; margin: -40px auto 40px; padding: 0 16px; display: grid; gap: 16px; }
+    section { background: #fff; border-radius: 12px; padding: 22px 26px; box-shadow: 0 4px 18px rgba(0, 0, 0, .06); }
+    h2 { margin-top: 0; font-size: 1.15rem; color: var(--a); }
+    ul { padding-left: 20px; }
+    footer { text-align: center; color: var(--muted); font-size: .9rem; padding: 0 16px 32px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>{{NAME}}</h1>
+    <p>{{EMAIL}}</p>
+  </header>
+  <main>
+    <section>
+      <h2>About me</h2>
+      <!-- ✏️ Edit this paragraph: write a few lines about yourself. -->
+      <p>Hi! I am a Computer Science student. This page is hosted on the cloud as part of my Cloud Computing Laboratory.</p>
+      <p><b>Register number:</b> <!-- ✏️ add your register number here --> ________</p>
+    </section>
+    <section>
+      <h2>What I learned in Exercise 1</h2>
+      <ul>
+        <li>A static website can be hosted on a cloud service without managing any server.</li>
+        <li>GitHub Pages stores my files in a repository and serves them over HTTPS through a CDN.</li>
+        <li>Every commit to the repository automatically redeploys the site.</li>
+        <!-- ✏️ add one more point in your own words -->
+      </ul>
+    </section>
+    <section>
+      <h2>My skills &amp; interests</h2>
+      <!-- ✏️ Replace with your own -->
+      <p>Programming · Cloud computing · Web development</p>
+    </section>
+  </main>
+  <footer>{{COURSE}} · {{YEAR}} · Hosted on GitHub Pages ☁</footer>
+</body>
+</html>
